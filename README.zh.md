@@ -428,6 +428,7 @@ npm run dev        # http://localhost:5173
 
 | 版本 | 日期 | 主要内容 | 发布说明 |
 | --- | --- | --- | --- |
+| v2.28.0 | 2026-12-05 | 作品集页面加入 TRACE 项目卡片和11月运营状态（Oracle Cloud、文章160篇以上） | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.28.0) |
 | v2.27.2 | 2026-11-17 | 修复：短视频直接下载服务器的 Caddy 因可执行文件的文件权限（setcap）无法启动 | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.27.2) |
 | v2.27.1 | 2026-11-17 | 修复：短视频直接下载服务器在生产环境未能启动（hostPort → k3s ServiceLB，blog 命名空间保持 restricted 安全级别） | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.27.1) |
 | v2.27.0 | 2026-11-16 | AdSense 第三次应对：运营者可将文章仅从搜索收录、站点地图和广告中排除（管理后台），排除 10/12 一天发布的 57 篇课程笔记连载（站点地图文章 126→69） | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.27.0) |
