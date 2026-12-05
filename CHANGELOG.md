@@ -10,8 +10,26 @@ main에 이 파일의 맨 위 버전이 새로 들어오면 `.github/workflows/r
 
 ## [Unreleased]
 
+## [2.28.0] - 2026-12-05
+
+**목표: 포트폴리오 화면을 11월 기준으로 최신화**
+11/2 Oracle Cloud 이전과 최종 프로젝트 TRACE(10/30~11/19)가 /portfolio에 빠져 있었다.
+
 ### 화면
-- /portfolio를 11월 기준으로 고침: 프로젝트 카드에 TRACE(3인 팀, 담당 A: 서버 6개·계약·배포)를 더해 세 칸으로, 글 수 120편 → 160편 넘게, devlog 운영을 Oracle Cloud 무료 서버(k3s) + Cloudflare Tunnel로, 기술 줄에 Gateway JWT 검증·RabbitMQ 이벤트 계약(TRACE). 모바일은 한 칸, 인쇄는 A4 첫 장 그대로
+- /portfolio를 11월 기준으로 고침: 프로젝트 카드에 TRACE(3인 팀, 담당 A: 서버 6개·계약·배포)를 더해 세 칸으로, 글 수 120편 → 160편 넘게, devlog 운영을 Oracle Cloud 무료 서버(k3s) + Cloudflare Tunnel로, 기술 줄에 Gateway JWT 검증·RabbitMQ 이벤트 계약(TRACE). 모바일은 한 칸, 인쇄는 A4 첫 장 그대로 (#534)
+
+### 고침
+- 내려받기 속도 점검 워크플로의 Caddyfile 검사가 이미지 이름이 두 줄로 잡혀 깨지던 문제 (#533, 운영 앱 영향 없음)
+
+![v2.28.0 포트폴리오 프로젝트 3칸](assets/releases/v2.28.0/portfolio-after.png)
+
+### 포함된 작업
+| 이슈 | 브랜치 | PR |
+|---|---|---|
+| 포트폴리오 11월 최신화 | `feature/portfolio-trace-update` | #534 |
+| 속도 점검의 Caddyfile 검사가 이미지 이름 두 줄로 깨지던 문제(점검 워크플로만) | `fix/download-check-caddy-image` | #533 |
+
+**비교:** [v2.27.2...v2.28.0](https://github.com/AIGJ-01-002-blog/devlog/compare/v2.27.2...v2.28.0)
 
 ## [2.27.2] - 2026-11-17
 
