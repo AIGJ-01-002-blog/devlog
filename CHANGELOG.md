@@ -10,6 +10,9 @@ main에 이 파일의 맨 위 버전이 새로 들어오면 `.github/workflows/r
 
 ## [Unreleased]
 
+### 화면
+- /portfolio를 11월 기준으로 고침: 프로젝트 카드에 TRACE(3인 팀, 담당 A: 서버 6개·계약·배포)를 더해 세 칸으로, 글 수 120편 → 160편 넘게, devlog 운영을 Oracle Cloud 무료 서버(k3s) + Cloudflare Tunnel로, 기술 줄에 Gateway JWT 검증·RabbitMQ 이벤트 계약(TRACE). 모바일은 한 칸, 인쇄는 A4 첫 장 그대로
+
 ## [2.27.2] - 2026-11-17
 
 **목표: 쇼츠 영상 직접 받기 서버를 실제로 켜기(2차)**
