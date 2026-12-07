@@ -428,6 +428,7 @@ We follow [Semantic Versioning](https://semver.org/). New features bump the mino
 
 | Version | Date | Highlights | Release notes |
 | --- | --- | --- | --- |
+| v2.29.1 | 2026-12-08 | Deploy image build retries Maven up to three times when Maven Central briefly refuses downloads | [View](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.1) |
 | v2.29.0 | 2026-12-08 | Fixed layout shift (CLS) on first load of the home and /about pages | [View](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.0) |
 | v2.28.0 | 2026-12-05 | Portfolio page: added the TRACE project card and November status (Oracle Cloud, 160+ posts) | [View](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.28.0) |
 | v2.27.2 | 2026-11-17 | Fix: the direct shorts video server's Caddy failed to start because of the binary's file capability (setcap) | [View](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.27.2) |

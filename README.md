@@ -426,6 +426,7 @@ npm run dev        # http://localhost:5173
 
 | 버전 | 날짜 | 주요 내용 | 릴리스 노트 |
 | --- | --- | --- | --- |
+| v2.29.1 | 2026-12-08 | 배포 이미지 빌드가 Maven 서버의 일시 거절로 멈추던 문제 수정(세 번까지 다시 시도) | [보기](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.1) |
 | v2.29.0 | 2026-12-08 | 홈·소개(/about) 첫 화면이 열릴 때 내용이 밀리던 문제(CLS) 수정 | [보기](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.0) |
 | v2.28.0 | 2026-12-05 | 포트폴리오 화면에 TRACE 프로젝트 카드와 11월 운영 상태(Oracle Cloud, 글 160편+) 반영 | [보기](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.28.0) |
 | v2.27.2 | 2026-11-17 | 쇼츠 영상 직접 받기 서버의 Caddy가 실행 파일 권한(setcap) 때문에 멈추던 문제 수정 | [보기](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.27.2) |

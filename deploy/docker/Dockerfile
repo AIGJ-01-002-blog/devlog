@@ -19,9 +19,13 @@ COPY CHANGELOG.md /CHANGELOG.md
 # 릴리스 노트 사진(093): pom이 ../../assets/releases/를 jar의 static/release-assets/에 넣는다
 COPY assets/releases/ /assets/releases/
 COPY --from=web /web/dist/ ./src/main/resources/static/
+# Maven Central이 일부 러너에서 Maven 배포판 내려받기를 바로 거절할 때가 있다(2026-12-08 v2.29.0 배포 두 번 실패, 같은 시각 PR 빌드는 성공).
+# 바로 실패하는 일시 거절이라 mvnw는 간격을 두고 세 번까지 다시 시도한다
 RUN set -eu; \
     if [ -x ./gradlew ]; then ./gradlew --no-daemon -q bootJar -x test && cp "$(ls build/libs/*.jar | grep -v plain | head -1)" /app.jar; \
-    elif [ -x ./mvnw ]; then ./mvnw -q -B -DskipTests package && cp "$(ls target/*.jar | grep -v original | head -1)" /app.jar; \
+    elif [ -x ./mvnw ]; then \
+      for n in 1 2 3; do ./mvnw -q -B -DskipTests package && break; [ "$n" = 3 ] && exit 1; echo "Maven 빌드 재시도 $n/3" >&2; sleep $((n * 15)); done; \
+      cp "$(ls target/*.jar | grep -v original | head -1)" /app.jar; \
     else echo "gradlew 또는 mvnw가 없습니다" >&2; exit 1; fi
 # 계층 분리: 의존성 계층이 캐시되어 코드만 바뀌면 이미지 전송량이 작다
 RUN mkdir /layers && cd /layers && java -Djarmode=tools -jar /app.jar extract --layers --launcher --destination .

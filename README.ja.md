@@ -428,6 +428,7 @@ Kubernetes で試すなら、kind・k3s・Docker Desktop のどれでも `kubect
 
 | バージョン | 日付 | 主な内容 | リリースノート |
 | --- | --- | --- | --- |
+| v2.29.1 | 2026-12-08 | Maven サーバーの一時的な拒否でデプロイ用イメージのビルドが止まる問題を修正（最大3回再試行） | [見る](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.1) |
 | v2.29.0 | 2026-12-08 | ホーム・紹介（/about）を最初に開いたときに内容がずれる問題（CLS）を修正 | [見る](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.0) |
 | v2.28.0 | 2026-12-05 | ポートフォリオ画面に TRACE プロジェクトカードと11月の運用状況（Oracle Cloud、記事160本以上）を反映 | [見る](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.28.0) |
 | v2.27.2 | 2026-11-17 | 修正：ショート動画の直接ダウンロードサーバーの Caddy が実行ファイルのファイル権限（setcap）で起動しなかった問題 | [見る](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.27.2) |
