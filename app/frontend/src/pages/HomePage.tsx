@@ -21,7 +21,7 @@ export function HomePage() {
   const trending = search.get('tab') === 'trending'
   const branch = trending ? null : search.get('branch')
   const [boot] = useState(() => takeInitialData<{ feed?: FeedPage; trending?: FeedPage }>('home'))
-  const { me, loading } = useAuth()
+  const { me } = useAuth()
   // 브랜치 버튼은 거르지 않은 최신 목록에서 뽑는다. 걸러 본 목록에서 뽑으면 다른 브랜치 버튼이 사라진다
   const [latest, setLatest] = useState<Card[] | null>(() => boot?.feed?.items ?? null)
   useEffect(() => { document.title = trending ? t('트렌딩 - devlog') : 'devlog' }, [trending])
@@ -35,7 +35,9 @@ export function HomePage() {
   return (
     <main className="container home-layout">
       <div className="home-main">
-        {!loading && !me?.authenticated && <HomeHero />}
+        {/* 로그인 확인을 기다리는 동안에도 소개를 그린다. 확인 뒤에 끼워 넣으면 아래 목록 전체가 밀렸다(CLS 0.855, 2026-12-05 실측).
+            방문자 대부분이 비회원이라, 로그인한 사람만 확인 뒤 소개가 접힌다 */}
+        {!me?.authenticated && <HomeHero />}
         <div className="home-head">
           <h1 className="page-title">{trending ? t('트렌딩') : t('개발 기록')}</h1>
           <p className="muted small">{trending ? TRENDING_HINT : t('새 글은 main에 쌓이고, 이어지는 글은 시리즈·주제 브랜치로 갈라져요.')}</p>
