@@ -18,6 +18,8 @@ import { SeriesPage } from './pages/SeriesPage'
 import { PortfolioPage } from './pages/PortfolioPage'
 // 사이트 포트폴리오는 작은 화면이라 처음부터 같이 받는다. lazy면 서버 본문을 지운 뒤 다시 그려 첫 화면이 밀렸다(CLS 1.08, v2.13.0 보고)
 import { SitePortfolioPage } from './pages/SitePortfolioPage'
+// 소개(/about)도 같은 이유로 처음부터 같이 받는다. lazy일 때 CLS 0.93(2026-12-05 실측)
+import { AboutPage } from './pages/AboutPage'
 import { LikedPage, RecentReadsPage } from './pages/LikedPage'
 import { FeedPage } from './pages/FeedPage'
 import { FollowsPage } from './pages/FollowsPage'
@@ -66,7 +68,6 @@ const AdminMembersPage = lazyPage(() => import('./pages/AdminMembersPage'), 'Adm
 const AdminInquiriesPage = lazyPage(() => import('./pages/AdminInquiriesPage'), 'AdminInquiriesPage')
 const RssGuidePage = lazyPage(() => import('./pages/RssGuidePage'), 'RssGuidePage')
 const AdminInquiryPage = lazyPage(() => import('./pages/AdminInquiryPage'), 'AdminInquiryPage')
-const AboutPage = lazyPage(() => import('./pages/AboutPage'), 'AboutPage')
 const ContactPage = lazyPage(() => import('./pages/ContactPage'), 'ContactPage')
 const StudioPage = lazyPage(() => import('./pages/StudioPage'), 'StudioPage')
 const DashboardPage = lazyPage(() => import('./pages/DashboardPage'), 'DashboardPage')
