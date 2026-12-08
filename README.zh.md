@@ -428,6 +428,7 @@ npm run dev        # http://localhost:5173
 
 | 版本 | 日期 | 主要内容 | 发布说明 |
 | --- | --- | --- | --- |
+| v2.29.1 | 2026-12-08 | 修复 Maven 服务器临时拒绝下载导致部署镜像构建失败的问题（最多重试3次） | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.1) |
 | v2.29.0 | 2026-12-08 | 修复首页和介绍页（/about）首次打开时内容跳动（CLS）的问题 | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.29.0) |
 | v2.28.0 | 2026-12-05 | 作品集页面加入 TRACE 项目卡片和11月运营状态（Oracle Cloud、文章160篇以上） | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.28.0) |
 | v2.27.2 | 2026-11-17 | 修复：短视频直接下载服务器的 Caddy 因可执行文件的文件权限（setcap）无法启动 | [查看](https://github.com/AIGJ-01-002-blog/devlog/releases/tag/v2.27.2) |
